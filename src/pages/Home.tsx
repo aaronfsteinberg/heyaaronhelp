@@ -37,12 +37,9 @@ const questions = [
   '“...why can’t I get out of this loop I’m stuck in?”',
   '“...how do we stop fighting all the time?”',
   '“...can you help me get my f*&#ing life to work better?”',
+  '“...what makes a relationship actually work?”',
 ];
 
-const topics = [
-  ['General Well-Being', 'Performance'],
-  ['Leadership & Communication', 'Relationships'],
-];
 
 // The questions read as incoming messages: white bubbles with the tail bottom-left,
 // stepped across the column so they don't sit in a flat stack.
@@ -167,8 +164,9 @@ export default function Home() {
             <strong className="font-semibold text-navy">
               live sessions and asynchronous video and voice support
             </strong>{' '}
-            to help individuals and couples explore these questions, and all the other important ones. It’s sort of
-            like therapy, but you actually look forward to it.
+            to help individuals and couples explore these questions, and all the other important ones. Things like who
+            you are, identity and relationship crises, what the hell we’re doing here. It’s sort of like therapy, but
+            you actually look forward to it.
           </p>
 
           <div className="mt-8 flex flex-col items-center gap-3 tablet:mt-10">
@@ -222,47 +220,6 @@ export default function Home() {
             </p>
             <div className="mt-2 flex justify-center tablet:justify-start">
               <ButtonLink to="/about">About Me</ButtonLink>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* What we can work on — the official list is a card lying on top of the big stuff underneath */}
-      <section className="bg-ice-100 pt-15 pb-10 tablet:pt-24 tablet:pb-12 desktop:pt-30 desktop:pb-14">
-        <div className="site-container flex flex-col items-center">
-          <h2 className={`${display()} text-center`}>What we can work on</h2>
-          <div className="mt-9 w-full max-w-[940px] tablet:mt-14">
-            <div className="relative z-10 mx-auto w-[calc(100%-28px)] max-w-[760px]">
-              <span aria-hidden="true" className="absolute inset-0 rotate-2 rounded-2xl bg-ice-400" />
-              <div className="relative flex -rotate-1 flex-col gap-2 rounded-2xl bg-white px-6 py-6 shadow-[0_18px_40px_-18px_rgba(13,45,67,0.55)] tablet:flex-row tablet:justify-center tablet:gap-10 tablet:px-10 tablet:py-8 desktop:gap-12">
-                {topics.map((col) => (
-                  <ul key={col[0]} className="flex flex-col gap-2">
-                    {col.map((item) => (
-                      <li
-                        key={item}
-                        className="flex items-center gap-4 text-lg leading-[1.4] font-light text-ink tablet:text-xl tablet:whitespace-nowrap desktop:text-[22px]"
-                      >
-                        <img src="/images/check.svg" alt="" width={24} height={25} className="flex-none" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                ))}
-              </div>
-            </div>
-            <div className="-mt-12 rounded-3xl bg-navy px-6 pt-[84px] pb-10 text-center text-white tablet:-mt-14 tablet:rounded-[32px] tablet:px-14 tablet:pt-[104px] tablet:pb-14 desktop:px-20 desktop:pb-16">
-              <p className="text-[17px] leading-normal font-light text-ice-300 tablet:text-xl">
-                That’s the official list. But honestly, what I really love is the big stuff:
-              </p>
-              <p className="mt-3 font-serif text-[26px] leading-[1.25] text-balance tablet:mt-4 tablet:text-4xl desktop:text-[44px] desktop:leading-[1.2]">
-                who you are, identity crises, what the hell we’re doing here, and what makes a relationship actually
-                work.
-              </p>
-              <div className="mt-8 tablet:mt-10">
-                <ButtonLink to="/services" className={lightButtonClasses}>
-                  Services
-                </ButtonLink>
-              </div>
             </div>
           </div>
         </div>
