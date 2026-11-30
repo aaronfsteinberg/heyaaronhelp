@@ -62,6 +62,10 @@ export default function Services() {
                 model that I’ve created and refined over the 16 years that I’ve been in this field.
               </p>
             </div>
+            {/* Placeholder until the framework handout exists: it will link to the download. */}
+            <div className="mt-8 flex justify-center tablet:mt-10">
+              <span className={`${buttonClasses} cursor-default`}>Learn My Framework</span>
+            </div>
             <div className="mt-10 flex flex-col items-center tablet:mt-12">
               <h3 className="text-center font-serif text-xl leading-[1.3] text-ink-dark tablet:text-2xl">
                 What we can work on
@@ -76,10 +80,6 @@ export default function Services() {
                   </li>
                 ))}
               </ul>
-            </div>
-            {/* Placeholder until the framework handout exists: it will link to the download. */}
-            <div className="mt-8 flex justify-center tablet:mt-10">
-              <span className={`${buttonClasses} cursor-default`}>Learn My Framework</span>
             </div>
           </div>
         </div>
