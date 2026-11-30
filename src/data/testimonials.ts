@@ -34,16 +34,6 @@ export const featured: BannerTestimonial[] = [
     tint: ['#e3e2e6', '#e7e0d7'],
   },
   {
-    name: 'Lane 8',
-    role: 'Musician & Producer',
-    quote:
-      'Aaron’s ability to convey complex concepts in a lighthearted and accessible way—while still being sincere—is incredibly useful. He is terrific at what he does and his work has helped me tremendously. I highly recommend his services.',
-    src: '/images/testimonial-lane8.jpg',
-    photo: 'right',
-    tone: 'dark',
-    tint: ['#071465', '#08165f'],
-  },
-  {
     name: 'Erika Shelton',
     role: 'Yoga Teacher and Entrepreneur',
     quote:
@@ -54,6 +44,16 @@ export const featured: BannerTestimonial[] = [
     tint: ['#afd8dc', '#fcf4e2'],
     position: 'center 28%',
   },
+  {
+    name: 'Lane 8',
+    role: 'Musician & Producer',
+    quote:
+      'Aaron’s ability to convey complex concepts in a lighthearted and accessible way—while still being sincere—is incredibly useful. He is terrific at what he does and his work has helped me tremendously. I highly recommend his services.',
+    src: '/images/testimonial-lane8.jpg',
+    photo: 'right',
+    tone: 'dark',
+    tint: ['#071465', '#08165f'],
+  },
 ];
 
 /**
@@ -63,6 +63,16 @@ export const featured: BannerTestimonial[] = [
  * the testimonials doc.
  */
 export const rotation: BannerTestimonial[] = [
+  {
+    name: "Kristy & Andrew",
+    quote:
+      "Aaron was there for us at a time when we didn’t think we would make it. Our marriage was in shambles. He worked with us individually and as a couple, helping us heal, say and face hard truths, and rebuild. His ability to hold space for us, and to challenge us when we needed it, was one of the biggest reasons we came through that tough time better than ever.",
+    src: '/images/testimonials/kristy-andrew-moreno.jpg',
+    photo: 'right',
+    tone: 'light',
+    tint: ['#f3eeec', '#efe8e3'],
+    position: 'center top',
+  },
   {
     name: "Jenna & Hagan",
     quote:
@@ -94,6 +104,16 @@ export const rotation: BannerTestimonial[] = [
     tone: 'light',
     tint: ['#d4dbd0', '#d0d8cc'],
     position: 'center 5%',
+  },
+  {
+    name: "Lily & Mike",
+    quote:
+      "Working with Aaron has been one of the most transformative experiences of our journey in couples work. The ability to share a challenging conversation or conflict in real time and receive thoughtful feedback within a couple days, when things are still fresh, has been truly invaluable. For the first time, we’ve experienced real progress, both as individuals and as a couple.",
+    src: '/images/testimonials/lily-mike.jpg',
+    photo: 'right',
+    tone: 'light',
+    tint: ['#cbddf2', '#dbe1e2'],
+    position: 'center top',
   },
   {
     name: "Jack Parmer",
@@ -170,16 +190,6 @@ export const rotation: BannerTestimonial[] = [
     tone: 'dark',
     tint: ['#30181e', '#441e25'],
     position: 'center 5%',
-  },
-  {
-    name: "Kristy & Andrew Moreno",
-    quote:
-      "Aaron was there for us at a time when we didn’t think we would make it. Our marriage was in shambles. He worked with us individually and as a couple, helping us heal, say and face hard truths, and rebuild. His ability to hold space for us, and to challenge us when we needed it, was one of the biggest reasons we came through that tough time better than ever.",
-    src: '/images/testimonials/kristy-andrew-moreno.jpg',
-    photo: 'right',
-    tone: 'light',
-    tint: ['#f3eeec', '#efe8e3'],
-    position: 'center top',
   },
   {
     name: "Dr. Sara Estrin",
