@@ -2,6 +2,8 @@ export interface Testimonial {
   name: string;
   role: string;
   quote: string;
+  /** Headshot, where the quote is shown with one. */
+  src?: string;
 }
 
 /** A testimonial shown as a wide banner: the person's photo extended across a rounded card. */
@@ -208,6 +210,7 @@ export const rotation: BannerTestimonial[] = [
 export const sessionsQuote: Testimonial = {
   name: "Dr. Jaqueline Soboti",
   role: "DSW, Licensed Clinical Social Worker",
+  src: '/images/testimonial-jaqueline.jpg',
   quote:
     "Aaron is so good at helping you grow. He’s able to use anything you bring him to help you face challenges and grow tremendously, and he always seems to create big a-ha moments. He’s awesome.",
 };
@@ -215,6 +218,7 @@ export const sessionsQuote: Testimonial = {
 export const asyncQuote: Testimonial = {
   name: "Molly Millwood",
   role: "Ph.D. Psychologist",
+  src: '/images/testimonial-molly.jpg',
   quote:
-    "I have witnessed Aaron’s method of working asynchronously with people in need of support, and I have been consistently impressed by his skills and his approach.  He is both humble and confident, and he is accessible and friendly while maintaining professionalism.  As a licensed psychologist, I can say without hesitation that he has a strong, nuanced understanding – grounded in science – of what allows individuals and couples to function well and what makes them struggle.  Most importantly, Aaron demonstrates truly remarkable emotional attunement.  His warmth and compassion for those who seek his support are unparalleled.",
+    "I have witnessed Aaron’s method of working asynchronously with people in need of support, and I have been consistently impressed by his skills and his approach. As a licensed psychologist, I can say without hesitation that he has a strong, nuanced understanding – grounded in science – of what allows individuals and couples to function well and what makes them struggle. His warmth and compassion for those who seek his support are unparalleled.",
 };

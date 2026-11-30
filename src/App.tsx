@@ -1,6 +1,6 @@
 import { Route, Routes } from 'react-router';
 import About from './pages/About';
-import Coaching from './pages/Coaching';
+import Services from './pages/Services';
 import Contact from './pages/Contact';
 import Home from './pages/Home';
 import NotFound from './pages/NotFound';
@@ -11,7 +11,7 @@ export default function App() {
   return (
     <Routes>
       <Route index element={<Home />} />
-      <Route path="services" element={<Coaching />} />
+      <Route path="services" element={<Services />} />
       <Route path="about" element={<About />} />
       <Route path="projects" element={<Projects />} />
       <Route path="press" element={<Press />} />
