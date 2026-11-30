@@ -206,8 +206,8 @@ export default function Home() {
               .
             </p>
             <p>
-              It also pains me to call myself a coach, yet I also refuse to tell you I’m a “self-awareness and freedom
-              specialist” or some nonsense like that. I’m kind of just a guy.
+              While it pains me to call myself a “coach,” I refuse come up with my version of “self-awareness,
+              confidence, and freedom master” or some nonsense like that. I’m just kind of a guy.
             </p>
             <p>
               But I’ve also been meditating since I was five, and I’ve studied as much psychology, spirituality,
