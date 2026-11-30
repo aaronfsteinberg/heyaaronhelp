@@ -74,15 +74,15 @@ export const rotation: BannerTestimonial[] = [
     position: 'center top',
   },
   {
-    name: "Emily Long",
-    role: "Founder and CEO at Edera",
+    name: "Iris McAlpin",
+    role: "AMFT, Certified Master Trauma Therapist",
     quote:
-      "Aaron is a very skilled practitioner. Whatever you bring him — whether it’s work or relationships or personal wellbeing — he can be with you there and provide safe but also practical support and guidance. I highly recommend learning from him or working with him.",
-    src: '/images/testimonials/emily-long.jpg',
+      "Aaron is a unicorn. He’s whip smart and extremely analytical but also incredibly emotionally aware, heartfelt, and attuned. He’s the most skilled person I have ever met at balancing being searingly direct with being empathetic, compassionate, and loving in his delivery.",
+    src: '/images/testimonials/iris-mcalpin.jpg',
     photo: 'right',
-    tone: 'dark',
-    tint: ['#312e2a', '#34322e'],
-    position: 'center 5%',
+    tone: 'light',
+    tint: ['#f9f5d2', '#f9f4cf'],
+    position: 'center 10%',
   },
   {
     name: "Zach Silverman",
@@ -145,7 +145,7 @@ export const rotation: BannerTestimonial[] = [
     src: '/images/testimonials/paul-angie.jpg',
     photo: 'right',
     tone: 'dark',
-    tint: ['#152116', '#182215'],
+    tint: ['#101e16', '#122216'],
     position: 'center 45%',
   },
   {
@@ -160,15 +160,15 @@ export const rotation: BannerTestimonial[] = [
     position: 'center 12%',
   },
   {
-    name: "Iris McAlpin",
-    role: "AMFT, Certified Master Trauma Therapist",
+    name: "Emily Long",
+    role: "Founder and CEO at Edera",
     quote:
-      "Aaron is a unicorn. He’s whip smart and extremely analytical but also incredibly emotionally aware, heartfelt, and attuned. He’s the most skilled person I have ever met at balancing being searingly direct with being empathetic, compassionate, and loving in his delivery.",
-    src: '/images/testimonials/iris-mcalpin.jpg',
+      "Aaron is a very skilled practitioner. Whatever you bring him — whether it’s work or relationships or personal wellbeing — he can be with you there and provide safe but also practical support and guidance. I highly recommend learning from him or working with him.",
+    src: '/images/testimonials/emily-long.jpg',
     photo: 'right',
-    tone: 'light',
-    tint: ['#f9f5d2', '#f9f4cf'],
-    position: 'center 10%',
+    tone: 'dark',
+    tint: ['#312e2a', '#34322e'],
+    position: 'center 5%',
   },
   {
     name: "Lily & Mike",
@@ -177,7 +177,7 @@ export const rotation: BannerTestimonial[] = [
     src: '/images/testimonials/lily-mike.jpg',
     photo: 'right',
     tone: 'light',
-    tint: ['#cbddf2', '#dbe1e2'],
+    tint: ['#ccddf2', '#d9e0d3'],
     position: 'center top',
   },
   {
