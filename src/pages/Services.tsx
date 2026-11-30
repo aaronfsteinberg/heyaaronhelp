@@ -169,7 +169,7 @@ export default function Services() {
                   </blockquote>
                   <figcaption className="mt-3 flex flex-col font-sans">
                     <span className="text-base leading-[1.4] font-bold text-ink-dark">{d.name}</span>
-                    {d.role && <span className="text-[15px] leading-[1.4] text-ink">{d.role}</span>}
+                    {d.role && <span className="text-[15px] leading-[1.4] whitespace-pre-line text-ink">{d.role}</span>}
                   </figcaption>
                 </div>
               </figure>
