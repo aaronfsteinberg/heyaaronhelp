@@ -208,16 +208,16 @@ export const rotation: BannerTestimonial[] = [
 
 /** Shown on Services next to each way of working. */
 export const sessionsQuote: Testimonial = {
-  name: "Dr. Jaqueline Soboti, DSW",
-  role: "Licensed Clinical Social Worker",
+  name: "Dr. Jaqueline Soboti",
+  role: "Doctor of Social Work, Licensed Clinical Social Worker",
   src: '/images/testimonial-jaqueline.jpg',
   quote:
     "Aaron is so good at helping you grow. He’s able to use anything you bring him to help you face challenges and grow tremendously, and he always seems to create big a-ha moments. He has all the coaching skills but he’s also well-versed in the norms of therapy and counseling. He’s awesome.",
 };
 
 export const asyncQuote: Testimonial = {
-  name: "Dr. Molly Millwood, Ph.D.",
-  role: "Psychologist",
+  name: "Dr. Molly Millwood",
+  role: "PhD, Licensed Psychologist",
   src: '/images/testimonial-molly.jpg',
   quote:
     "I have witnessed Aaron working asynchronously, and I have been consistently impressed by his skills and his approach. I can say without hesitation that he has a strong, nuanced understanding – grounded in science – of what allows individuals and couples to function well and what makes them struggle. His warmth and compassion for those who seek his support are unparalleled.",
