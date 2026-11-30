@@ -54,7 +54,7 @@ export default function Services() {
               </p>
               <p>
                 One way to think about coaching is it’s a place to help you figure out what you want and get you closer
-                to it than you get on your own. In practice, it’s a guided conversation that uses inquiry, feedback,
+                to it, more efficiently, than you would get on your own. In practice, it’s a guided conversation that uses inquiry, feedback,
                 education, and skill-building to help you get to know yourself better, learn better emotional
                 regulation skills, and feel more agency in your life to close the gap between how you want to think,
                 feel, and act, and what you end up doing in the heat of the moment. You’ll also learn the best practices
