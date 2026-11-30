@@ -212,7 +212,7 @@ export const sessionsQuote: Testimonial = {
   role: "Doctor of Social Work,\nLicensed Clinical Social Worker",
   src: '/images/testimonial-jaqueline.jpg',
   quote:
-    "Aaron is so good at helping you grow. He’s able to use anything you bring him to help you face challenges and grow tremendously, and he always seems to create big a-ha moments. He has all the coaching skills but he’s also well-versed in the norms of therapy and counseling. He’s awesome.",
+    "Aaron is so good at helping you grow. He’s able to use anything you bring him to help you face challenges and grow tremendously, and he always seems to create big a-ha moments. He has all the coaching skills but he’s also well-versed in the norms and practices of therapy and counseling. He’s awesome.",
 };
 
 export const asyncQuote: Testimonial = {
