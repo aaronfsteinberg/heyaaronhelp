@@ -74,16 +74,6 @@ export const rotation: BannerTestimonial[] = [
     position: 'center top',
   },
   {
-    name: "Jenna & Hagan",
-    quote:
-      "We feel so much more confident in our ability to show up and do what it takes to make our relationship better. Aaron has condensed many years of study and practice into his work. We felt understood in a deep way, and his vibrancy, enthusiasm, and clarity left us so energized!",
-    src: '/images/testimonials/jenna-hagan.jpg',
-    photo: 'right',
-    tone: 'light',
-    tint: ['#e6e0d8', '#e2ddd5'],
-    position: 'center 62%',
-  },
-  {
     name: "Emily Long",
     role: "Founder and CEO at Edera",
     quote:
@@ -106,14 +96,25 @@ export const rotation: BannerTestimonial[] = [
     position: 'center 5%',
   },
   {
-    name: "Lily & Mike",
+    name: "Jenna & Hagan",
     quote:
-      "Working with Aaron has been one of the most transformative experiences of our journey in couples work. The ability to share a challenging conversation or conflict in real time and receive thoughtful feedback within a couple days, when things are still fresh, has been truly invaluable. For the first time, we’ve experienced real progress, both as individuals and as a couple.",
-    src: '/images/testimonials/lily-mike.jpg',
+      "We feel so much more confident in our ability to show up and do what it takes to make our relationship better. Aaron has condensed many years of study and practice into his work. We felt understood in a deep way, and his vibrancy, enthusiasm, and clarity left us so energized!",
+    src: '/images/testimonials/jenna-hagan.jpg',
     photo: 'right',
     tone: 'light',
-    tint: ['#cbddf2', '#dbe1e2'],
-    position: 'center top',
+    tint: ['#e6e0d8', '#e2ddd5'],
+    position: 'center 62%',
+  },
+  {
+    name: "NoAmy Wolves",
+    role: "DJ",
+    quote:
+      "Aaron is skilled at listening and finding pieces to the puzzle that I didn’t even know existed. My thinking, and therefore my life, is so much different today than when I first met Aaron. Aaron helped me face my s#*! and provide a space for me to process it.",
+    src: '/images/testimonials/noamy-wolves.jpg',
+    photo: 'right',
+    tone: 'dark',
+    tint: ['#30181e', '#441e25'],
+    position: 'center 5%',
   },
   {
     name: "Jack Parmer",
@@ -138,6 +139,16 @@ export const rotation: BannerTestimonial[] = [
     position: 'center 25%',
   },
   {
+    name: "Paul & Angie",
+    quote:
+      "Aaron is one of the wisest, most compassionate and loving people we have ever met. We had reached out to Aaron when the two of us had come to, what felt like, a bit of a dead end in our relationship. Now, we have never been so happy, we have reached a point in our relationship that we never thought we would.",
+    src: '/images/testimonials/paul-angie.jpg',
+    photo: 'right',
+    tone: 'dark',
+    tint: ['#152116', '#182215'],
+    position: 'center 45%',
+  },
+  {
     name: "Ben Tollerene",
     role: "Professional Poker Player",
     quote:
@@ -147,16 +158,6 @@ export const rotation: BannerTestimonial[] = [
     tone: 'dark',
     tint: ['#090a3d', '#071146'],
     position: 'center 12%',
-  },
-  {
-    name: "Paul & Angie",
-    quote:
-      "Aaron is one of the wisest, most compassionate and loving people we have ever met. We had reached out to Aaron when the two of us had come to, what felt like, a bit of a dead end in our relationship. Now, we have never been so happy, we have reached a point in our relationship that we never thought we would.",
-    src: '/images/testimonials/paul-angie.jpg',
-    photo: 'right',
-    tone: 'dark',
-    tint: ['#152116', '#182215'],
-    position: 'center 45%',
   },
   {
     name: "Iris McAlpin",
@@ -170,48 +171,14 @@ export const rotation: BannerTestimonial[] = [
     position: 'center 10%',
   },
   {
-    name: "Monica Sanny",
-    role: "Lead Meditation Teacher at The David Lynch Foundation",
+    name: "Lily & Mike",
     quote:
-      "Working with Aaron changed my life! I would not be where I am today without his brilliance, insight and support. I have grown more with him than any other time of my life. I truly believe he’s one of the greats in his field!",
-    src: '/images/testimonials/monica-sanny.jpg',
+      "Working with Aaron has been one of the most transformative experiences of our journey in couples work. The ability to share a challenging conversation or conflict in real time and receive thoughtful feedback within a couple days has been truly invaluable. For the first time, we’ve experienced real progress, both as individuals and as a couple.",
+    src: '/images/testimonials/lily-mike.jpg',
     photo: 'right',
     tone: 'light',
-    tint: ['#ccd5c8', '#cccfc9'],
-    position: 'center 15%',
-  },
-  {
-    name: "NoAmy Wolves",
-    role: "DJ",
-    quote:
-      "Aaron is skilled at listening and finding pieces to the puzzle that I didn’t even know existed. My thinking, and therefore my life, is so much different today than when I first met Aaron. Aaron helped me face my s#*! and provide a space for me to process it.",
-    src: '/images/testimonials/noamy-wolves.jpg',
-    photo: 'right',
-    tone: 'dark',
-    tint: ['#30181e', '#441e25'],
-    position: 'center 5%',
-  },
-  {
-    name: "Dr. Sara Estrin",
-    role: "Urgent Care Physician at Cedars-Sinai",
-    quote:
-      "Aaron has helped me face and work on core issues and fears, and I feel safe with his guidance through these dark, scary, vulnerable places. I find our sessions are invaluable. I respect and honor his brilliant work, and am so grateful for his presence in my life.",
-    src: '/images/testimonials/sara-estrin.jpg',
-    photo: 'right',
-    tone: 'light',
-    tint: ['#e1e1e1', '#e1e1e1'],
-    position: 'center 35%',
-  },
-  {
-    name: "Jeanette Brousseau",
-    role: "Tech Salesperson",
-    quote:
-      "Extremely compassionate, massive empath, genuinely cares. Aaron is one of the best people I’ve ever met. In every way Aaron has changed my life. Aaron has helped me feel at home within myself.",
-    src: '/images/testimonials/jeanette-brousseau.jpg',
-    photo: 'right',
-    tone: 'light',
-    tint: ['#f3f3f3', '#e0dfe0'],
-    position: 'center 5%',
+    tint: ['#cbddf2', '#dbe1e2'],
+    position: 'center top',
   },
   {
     name: "Juan-Carlos Faust",
@@ -223,6 +190,17 @@ export const rotation: BannerTestimonial[] = [
     tone: 'light',
     tint: ['#f2f0f0', '#e8e2e1'],
     position: 'center 5%',
+  },
+  {
+    name: "Monica Sanny",
+    role: "Lead Meditation Teacher at The David Lynch Foundation",
+    quote:
+      "Working with Aaron changed my life! I would not be where I am today without his brilliance, insight and support. I have grown more with him than any other time of my life. I truly believe he’s one of the greats in his field!",
+    src: '/images/testimonials/monica-sanny.jpg',
+    photo: 'right',
+    tone: 'light',
+    tint: ['#ccd5c8', '#cccfc9'],
+    position: 'center 15%',
   },
 ];
 
