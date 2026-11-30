@@ -66,7 +66,7 @@ export const rotation: BannerTestimonial[] = [
   {
     name: "Kristy & Andrew",
     quote:
-      "Aaron was there for us at a time when we didn’t think we would make it. Our marriage was in shambles. He worked with us individually and as a couple, helping us heal, say and face hard truths, and rebuild. His ability to hold space for us, and to challenge us when we needed it, was one of the biggest reasons we came through that tough time better than ever.",
+      "Aaron was there for us at a time when we didn’t think we would make it. Our marriage was in shambles. He worked with us individually and as a couple, helping us heal, say and face hard truths, and rebuild. His ability to be in it with us and to challenge us when needed was one of the biggest reasons we came through that tough time better than ever.",
     src: '/images/testimonials/kristy-andrew-moreno.jpg',
     photo: 'right',
     tone: 'light',
