@@ -34,11 +34,9 @@ const press = [
 ];
 
 const questions = [
-  '“...what do you make of this?”',
-  '“...how do I get out of this loop I’m stuck in?”',
+  '“...why can’t I get out of this loop I’m stuck in?”',
   '“...how do we have an actually good relationship?”',
-  '“...how do I get my f*&#ing life to work better?”',
-  '“...who am I, really?”',
+  '“...can you help me get my f*&#ing life to work better?”',
 ];
 
 const topics = [
@@ -49,7 +47,7 @@ const topics = [
 // The questions read as incoming messages: white bubbles with the tail bottom-left,
 // stepped across the column so they don't sit in a flat stack.
 const bubble =
-  'w-fit max-w-[92%] rounded-[24px] rounded-bl-md bg-white px-5 py-3 font-serif text-[19px] leading-[1.3] text-ink-dark shadow-[0_12px_28px_-16px_rgba(18,60,88,0.45)] tablet:max-w-[86%] tablet:rounded-[30px] tablet:rounded-bl-lg tablet:px-7 tablet:py-4 tablet:text-2xl desktop:text-[28px]';
+  'w-fit max-w-[92%] rounded-[24px] rounded-bl-md bg-white px-5 py-3 font-serif text-[19px] leading-[1.3] text-pretty text-ink-dark shadow-[0_12px_28px_-16px_rgba(18,60,88,0.45)] tablet:max-w-[86%] tablet:rounded-[30px] tablet:rounded-bl-lg tablet:px-7 tablet:py-4 tablet:text-2xl desktop:text-[28px]';
 const bubbleOffsets = ['', 'ml-[7%] tablet:ml-[9%]', 'ml-[2%] tablet:ml-[3%]', 'ml-[8%] tablet:ml-[13%]', 'ml-[4%] tablet:ml-[6%]'];
 
 export default function Home() {
@@ -144,7 +142,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Hey, Aaron... — the questions arrive as messages and the offer is Aaron's reply */}
+      {/* Hey, Aaron... — the questions arrive as messages; the offer follows as plain text */}
       <section className="overflow-hidden bg-ice-200 pt-15 pb-20 tablet:py-24 desktop:py-30">
         <div className="site-container flex flex-col items-center">
           <h2 className="text-center text-ink">
@@ -162,17 +160,18 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <div className="mt-6 flex items-end justify-end gap-3 tablet:mt-8 tablet:gap-4">
-              <p className="max-w-[560px] rounded-[24px] rounded-br-md bg-navy px-5 py-4 text-[17px] leading-normal font-light text-white tablet:rounded-[30px] tablet:rounded-br-lg tablet:px-7 tablet:py-5 tablet:text-xl tablet:leading-[1.45]">
-                I offer live sessions and asynchronous video and voice support to help individuals and couples explore
-                these questions, and all the other important ones. It’s sort of like therapy, but you actually look
-                forward to it.
-              </p>
-              <img src="/images/logo-header.svg" alt="" width={56} height={56} className="size-10 flex-none tablet:size-14" />
-            </div>
           </div>
 
-          <div className="mt-10 flex flex-col items-center gap-3 tablet:mt-14">
+          <p className="mt-10 max-w-[820px] text-center text-[19px] leading-[1.45] text-balance text-ink-dark tablet:mt-14 tablet:text-[22px] desktop:text-2xl desktop:leading-[1.45]">
+            I offer{' '}
+            <strong className="font-semibold text-navy">
+              live sessions and asynchronous video and voice support
+            </strong>{' '}
+            to help individuals and couples explore these questions, and all the other important ones. It’s sort of
+            like therapy, but you actually look forward to it.
+          </p>
+
+          <div className="mt-8 flex flex-col items-center gap-3 tablet:mt-10">
             <ButtonLink to="/contact">Book a Call</ButtonLink>
             <p className="text-[15px] leading-[1.4] font-light text-ink tablet:text-base">
               Worst case, you had a nice conversation.

@@ -81,17 +81,8 @@ export const rotation: BannerTestimonial[] = [
     src: '/images/testimonials/jenna-hagan.jpg',
     photo: 'right',
     tone: 'light',
-    tint: ['#ede8e0', '#ede8e0'],
-  },
-  {
-    name: "Paul & Angie",
-    quote:
-      "Aaron is one of the wisest, most compassionate and loving people we have ever met. We had reached out to Aaron when the two of us had come to, what felt like, a bit of a dead end in our relationship. Now, we have never been so happy, we have reached a point in our relationship that we never thought we would.",
-    src: '/images/testimonials/paul-angie.jpg',
-    photo: 'right',
-    tone: 'dark',
-    tint: ['#152115', '#182215'],
-    position: 'center 45%',
+    tint: ['#e6e0d8', '#e2ddd5'],
+    position: 'center 62%',
   },
   {
     name: "Emily Long",
@@ -101,7 +92,7 @@ export const rotation: BannerTestimonial[] = [
     src: '/images/testimonials/emily-long.jpg',
     photo: 'right',
     tone: 'dark',
-    tint: ['#2f2e29', '#2d2c27'],
+    tint: ['#312e2a', '#34322e'],
     position: 'center 5%',
   },
   {
@@ -134,7 +125,7 @@ export const rotation: BannerTestimonial[] = [
     src: '/images/testimonials/courtney-joyce.jpg',
     photo: 'right',
     tone: 'light',
-    tint: ['#e3e9e1', '#e5e7df'],
+    tint: ['#d5ddcc', '#cdd5c9'],
     position: 'center 25%',
   },
   {
@@ -145,7 +136,7 @@ export const rotation: BannerTestimonial[] = [
     src: '/images/testimonials/andrew-moreno.jpg',
     photo: 'right',
     tone: 'dark',
-    tint: ['#262832', '#1e253a'],
+    tint: ['#292731', '#1c263d'],
     position: 'center top',
   },
   {
@@ -158,6 +149,16 @@ export const rotation: BannerTestimonial[] = [
     tone: 'dark',
     tint: ['#090a3d', '#071146'],
     position: 'center 12%',
+  },
+  {
+    name: "Paul & Angie",
+    quote:
+      "Aaron is one of the wisest, most compassionate and loving people we have ever met. We had reached out to Aaron when the two of us had come to, what felt like, a bit of a dead end in our relationship. Now, we have never been so happy, we have reached a point in our relationship that we never thought we would.",
+    src: '/images/testimonials/paul-angie.jpg',
+    photo: 'right',
+    tone: 'dark',
+    tint: ['#152116', '#182215'],
+    position: 'center 45%',
   },
   {
     name: "Iris McAlpin",
@@ -178,7 +179,7 @@ export const rotation: BannerTestimonial[] = [
     src: '/images/testimonials/monica-sanny.jpg',
     photo: 'right',
     tone: 'light',
-    tint: ['#cfd2d3', '#ccccdc'],
+    tint: ['#ccd5c8', '#cccfc9'],
     position: 'center 15%',
   },
   {
@@ -200,7 +201,7 @@ export const rotation: BannerTestimonial[] = [
     src: '/images/testimonials/sara-estrin.jpg',
     photo: 'right',
     tone: 'light',
-    tint: ['#d7d7d7', '#dbdbdb'],
+    tint: ['#e1e1e1', '#e1e1e1'],
     position: 'center 35%',
   },
   {
