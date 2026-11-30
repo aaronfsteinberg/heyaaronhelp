@@ -64,17 +64,6 @@ export const featured: BannerTestimonial[] = [
  */
 export const rotation: BannerTestimonial[] = [
   {
-    name: "Kristy Arnett",
-    role: "Author and Content Creator",
-    quote:
-      "When I first started working with Aaron, I was at the highest point in my career and the lowest point in my personal life. I was devastated, shaken, confused and completely lost. Every time we have a session, I hang up feeling so hopeful in the clarity he helped me find.",
-    src: '/images/testimonials/kristy-arnett.jpg',
-    photo: 'right',
-    tone: 'dark',
-    tint: ['#24183a', '#241933'],
-    position: 'center 20%',
-  },
-  {
     name: "Jenna & Hagan",
     quote:
       "We feel so much more confident in our ability to show up and do what it takes to make our relationship better. Aaron has condensed many years of study and practice into his work. We felt understood in a deep way, and his vibrancy, enthusiasm, and clarity left us so energized!",
@@ -129,17 +118,6 @@ export const rotation: BannerTestimonial[] = [
     position: 'center 25%',
   },
   {
-    name: "Andrew Moreno",
-    role: "Professional Poker Player",
-    quote:
-      "Aaron is someone who just understands human beings and their behavior. He’s masterfully guided me through difficult areas with calmness and I can honestly say that I haven’t been happier in quite a long time. I would highly recommend working with Aaron Steinberg as he has changed my life forever.",
-    src: '/images/testimonials/andrew-moreno.jpg',
-    photo: 'right',
-    tone: 'dark',
-    tint: ['#292731', '#1c263d'],
-    position: 'center top',
-  },
-  {
     name: "Ben Tollerene",
     role: "Professional Poker Player",
     quote:
@@ -192,6 +170,16 @@ export const rotation: BannerTestimonial[] = [
     tone: 'dark',
     tint: ['#30181e', '#441e25'],
     position: 'center 5%',
+  },
+  {
+    name: "Kristy & Andrew Moreno",
+    quote:
+      "Aaron was there for us at a time when we didn’t think we would make it. Our marriage was in shambles. He worked with us individually and as a couple, helping us heal, say and face hard truths, and rebuild. His ability to hold space for us, and to challenge us when we needed it, was one of the biggest reasons we came through that tough time better than ever.",
+    src: '/images/testimonials/kristy-andrew-moreno.jpg',
+    photo: 'right',
+    tone: 'light',
+    tint: ['#f3eeec', '#efe8e3'],
+    position: 'center top',
   },
   {
     name: "Dr. Sara Estrin",
