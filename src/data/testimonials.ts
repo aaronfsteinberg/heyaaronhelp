@@ -177,7 +177,7 @@ export const rotation: BannerTestimonial[] = [
     src: '/images/testimonials/lily-mike.jpg',
     photo: 'right',
     tone: 'light',
-    tint: ['#ccddf2', '#d9e0d3'],
+    tint: ['#e3e0d8', '#d3d9e2'],
     position: 'center top',
   },
   {
