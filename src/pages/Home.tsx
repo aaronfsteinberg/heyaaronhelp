@@ -216,7 +216,7 @@ export default function Home() {
             </p>
             <p>
               I’m trying to engage deeply and honestly with what we’re doing here and how to make the most out of life.
-              So, hey. If you want a partner who’s done this a lot to help figure out your version, that’s what I’m here
+              So, hey, if you want a partner who’s done this a lot to help figure out your version, that’s what I’m here
               for.
             </p>
             <div className="mt-2 flex justify-center tablet:justify-start">
