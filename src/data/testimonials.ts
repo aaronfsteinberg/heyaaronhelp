@@ -193,7 +193,7 @@ export const rotation: BannerTestimonial[] = [
   },
   {
     name: "Monica Sanny",
-    role: "Director of Development and Partnerships and Senior TM Meditation Teacher at The David Lynch Foundation",
+    role: "Director of Development and Partnerships\nSenior TM Meditation Teacher\nat The David Lynch Foundation",
     quote:
       "Working with Aaron changed my life! I would not be where I am today without his brilliance, insight and support. I have grown more with him than any other time of my life. I truly believe he’s one of the greats in his field!",
     src: '/images/testimonials/monica-sanny.jpg',

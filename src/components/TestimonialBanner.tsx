@@ -64,7 +64,7 @@ export function BannerBody({ t, showPhoto = true }: BannerBodyProps) {
         </div>
         <figcaption className="mt-5 flex flex-col font-sans desktop:mt-[26px]">
           <span className="text-lg leading-[1.4] font-bold desktop:text-xl">{t.name}</span>
-          {t.role && <span className="text-[15px] leading-[1.4] desktop:text-base">{t.role}</span>}
+          {t.role && <span className="text-[15px] leading-[1.4] whitespace-pre-line desktop:text-base">{t.role}</span>}
         </figcaption>
       </figure>
     </div>
