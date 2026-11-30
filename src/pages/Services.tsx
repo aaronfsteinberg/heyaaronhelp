@@ -36,7 +36,7 @@ const lift = 'shadow-[0_12px_28px_-16px_rgba(18,60,88,0.45)]';
 export default function Services() {
   return (
     <Layout title="Services — Hey Aaron Help">
-      {/* Title and what coaching is, with the four areas */}
+      {/* Title and what coaching is */}
       <section className="bg-paper pt-12 pb-15 tablet:pt-20 tablet:pb-24 desktop:pt-24 desktop:pb-30">
         <div className="site-container flex flex-col items-center">
           <h1 className="text-center font-serif text-[40px] leading-[1.1] text-ink tablet:text-[52px] desktop:text-[64px]">
@@ -66,22 +66,24 @@ export default function Services() {
             <div className="mt-8 flex justify-center tablet:mt-10">
               <span className={`${buttonClasses} cursor-default`}>Learn My Framework</span>
             </div>
-            <div className="mt-10 flex flex-col items-center tablet:mt-12">
-              <h3 className="text-center font-serif text-xl leading-[1.3] text-ink-dark tablet:text-2xl">
-                What we can work on
-              </h3>
-              <ul className="mt-4 flex flex-wrap justify-center gap-2 tablet:mt-5 tablet:flex-nowrap tablet:gap-3">
-                {areas.map((a) => (
-                  <li
-                    key={a}
-                    className="flex-none rounded-full bg-ice-200 px-4 py-2 text-[15px] leading-[1.3] whitespace-nowrap text-ink-dark tablet:py-2.5 tablet:text-base desktop:px-5"
-                  >
-                    {a}
-                  </li>
-                ))}
-              </ul>
-            </div>
           </div>
+        </div>
+      </section>
+
+      {/* What we can work on */}
+      <section className="bg-ice-100 pt-15 pb-15 tablet:py-20 desktop:py-24">
+        <div className="site-container flex flex-col items-center">
+          <h2 className={`${display()} text-center`}>What we can work on</h2>
+          <ul className="mt-6 flex flex-wrap justify-center gap-2 tablet:mt-8 tablet:flex-nowrap tablet:gap-3">
+            {areas.map((a) => (
+              <li
+                key={a}
+                className="flex-none rounded-full bg-white px-4 py-2 text-[15px] leading-[1.3] whitespace-nowrap text-ink-dark tablet:py-2.5 tablet:text-base desktop:px-5"
+              >
+                {a}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
