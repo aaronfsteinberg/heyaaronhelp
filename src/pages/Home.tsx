@@ -37,7 +37,7 @@ const questions = [
   '“...why can’t I get out of this loop I’m stuck in?”',
   '“...how do we stop fighting all the time?”',
   '“...can you help me get my f*&#ing life to work better?”',
-  '“...what makes a relationship actually work?”',
+  '“...what makes a relationship actually succeed?”',
 ];
 
 
