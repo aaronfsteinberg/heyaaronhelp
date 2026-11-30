@@ -164,7 +164,7 @@ export default function Home() {
             <strong className="font-semibold text-navy">
               live sessions and asynchronous video and voice support
             </strong>{' '}
-            to help individuals and couples explore these questions, and all the other important ones. Things like who
+            to help individuals and couples explore these questions, and many other important ones: things like who
             you are and what the hell we’re doing here, and identity and relationship crises (work, infidelity,
             whatever). It’s sort of like therapy, but you actually look forward to it.
           </p>
