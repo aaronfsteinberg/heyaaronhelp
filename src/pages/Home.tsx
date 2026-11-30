@@ -165,8 +165,9 @@ export default function Home() {
               live sessions and asynchronous video and voice support
             </strong>{' '}
             to help individuals and couples explore these questions, and many other important ones: things like who
-            you are and what the hell we’re doing here, and identity and relationship crises (work, infidelity,
-            whatever). It’s sort of like therapy, but you actually look forward to it.
+            you are and what the hell we’re doing here, and identity and relationship crises{' '}
+            <span className="whitespace-nowrap">(work, infidelity, whatever).</span> It’s sort of like therapy, but you
+            actually look forward to it.
           </p>
 
           <div className="mt-8 flex flex-col items-center gap-3 tablet:mt-10">
