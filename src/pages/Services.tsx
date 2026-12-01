@@ -1,4 +1,4 @@
-import ButtonLink, { buttonClasses } from '../components/ButtonLink';
+import ButtonLink from '../components/ButtonLink';
 import Layout from '../components/Layout';
 import { asyncQuote, sessionsQuote, type Testimonial } from '../data/testimonials';
 import { display, prose } from '../styles';
@@ -72,6 +72,10 @@ const philosophy = [
 ];
 
 // Same lift as the message bubbles on Home.
+/** Navy pill like the other buttons, but allowed to wrap for long labels. */
+const wrapButton =
+  'inline-flex min-h-12 max-w-full cursor-default items-center justify-center rounded-full bg-navy px-7 py-3.5 text-center font-fraunces text-sm leading-[1.3] text-balance text-white tablet:min-h-14 tablet:px-9 tablet:text-base desktop:min-h-16 desktop:px-10 desktop:text-xl';
+
 const lift = 'shadow-[0_12px_28px_-16px_rgba(18,60,88,0.45)]';
 
 export default function Services() {
@@ -103,9 +107,12 @@ export default function Services() {
                 model that I’ve created and refined over the 16 years that I’ve been in this field.
               </p>
             </div>
-            {/* Placeholder until the framework handout exists: it will link to the download. */}
-            <div className="mt-8 flex justify-center tablet:mt-10">
-              <span className={`${buttonClasses} cursor-default`}>Learn My Framework</span>
+            {/* Placeholders until the framework handout and podcast links exist. */}
+            <div className="mt-8 flex flex-col items-center gap-4 tablet:mt-10">
+              <span className={wrapButton}>Download a pdf of My Framework for Free</span>
+              <span className={wrapButton}>
+                Listen to My Podcast on How to Be a Client and Get the Most of Coaching or Therapy Sessions
+              </span>
             </div>
           </div>
         </div>
