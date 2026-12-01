@@ -166,7 +166,7 @@ export default function Home() {
             </strong>{' '}
             to help individuals and couples explore these questions, and many other important ones: things like who
             you are and what the hell we’re doing here, and identity and relationship crises{' '}
-            <span className="whitespace-nowrap">(work, infidelity, whatever).</span> It’s sort of like therapy, but you
+            <span className="whitespace-nowrap">(work, infidelity, health, whatever).</span> It’s sort of like therapy, but you
             actually look forward to it.
           </p>
 
