@@ -56,6 +56,12 @@ const ways: { title: string; text: string }[] = [
 // Shown under the tiles, each beneath the way of working it speaks to.
 const doctors: Testimonial[] = [sessionsQuote, asyncQuote];
 
+const pricing = [
+  'I charge $285 an hour for my time. It doesn’t matter if it’s live or asynchronous, however much time you utilize that is what you’re billed for.',
+  'For live, you can book as much or as little time as you want, but you need to pay for what you book regardless of what you use.',
+  'For async, I’ll bill you for the aggregate of what it takes to listen and respond to your messages every week.',
+];
+
 const philosophy = [
   'Although if you ask me, I’ll definitely give you my opinion and certainly the best practices, I really don’t like the orientation that a session has to be focused on a laundry list of things that are going wrong and the incessant problems we need to solve. When we do it this way, we tend to dread our sessions and not really want to keep going.',
   'I like it better to think of sessions or asynchronous communication as an exploration. You don’t have to come in with a problem to fix or only do it when something’s going wrong. You can bring an intention, something you want to talk about, or something you want to change. But in my model, we’re going to see what happens as you turn toward yourself. That’s usually where the good stuff is.',
@@ -178,6 +184,18 @@ export default function Services() {
 
           <div className="mt-12 tablet:mt-14">
             <ButtonLink to="/contact">Get Started</ButtonLink>
+          </div>
+        </div>
+      </section>
+
+      {/* Pricing */}
+      <section className="bg-ice-100 pt-15 pb-15 tablet:py-20 desktop:py-24">
+        <div className="site-container max-w-[700px]">
+          <h2 className={`${display()} text-center`}>Pricing</h2>
+          <div className={`mt-5 tablet:mt-6 ${prose}`}>
+            {pricing.map((p) => (
+              <p key={p.slice(0, 24)}>{p}</p>
+            ))}
           </div>
         </div>
       </section>
