@@ -79,7 +79,7 @@ const ways: { title: string; text: string }[] = [
   },
   {
     title: 'Async voice and video',
-    text: 'My innovation is asynchronous voice and video work. On your own schedule, you send me voice or video messages with your questions and whatever you’re thinking, feeling, or musing about. I send back everything that comes up for me when I hear it. I in no way think I’m God. We riff back and forth, and it helps you refine your life.',
+    text: 'My innovation is asynchronous voice and video work. On your own schedule, you send me voice or video messages with your questions and whatever you’re thinking, feeling, or musing about, whenever it comes up. I send back everything that comes up for me when I hear it. I in no way think I’m God. We riff back and forth, and bit by bit, your life starts working better.',
   },
 ];
 
