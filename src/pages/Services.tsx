@@ -8,33 +8,20 @@ import { display, prose } from '../styles';
 const areas: { group: string; topics: string[] }[] = [
   {
     group: 'Behavior and emotions',
-    topics: [
-      'Compulsive behavior and behavior change',
-      'Getting out of loops',
-      'Emotional regulation and capacity',
-      'Fear, anxiety, and depression',
-    ],
+    topics: ['Compulsive behavior', 'Getting out of loops', 'Emotional regulation', 'Anxiety and depression'],
   },
   {
     group: 'Relationships',
     topics: [
-      'Fighting and conflict',
+      'Conflict and communication',
       'Infidelity and rebuilding trust',
-      'Communication',
       'Intimacy and connection',
       'Relationships after kids',
     ],
   },
   {
     group: 'Who you are',
-    topics: [
-      'Identity',
-      'Meaning and purpose',
-      'Life transitions and midlife',
-      'Self-worth and perfectionism',
-      'Honesty and vulnerability',
-      'Meditation and spirituality',
-    ],
+    topics: ['Identity', 'Meaning and purpose', 'Self-worth and perfectionism', 'Honesty and vulnerability'],
   },
   {
     group: 'Work',
@@ -123,15 +110,15 @@ export default function Services() {
       <section className="bg-ice-100 pt-15 pb-15 tablet:py-20 desktop:py-24">
         <div className="site-container flex flex-col items-center">
           <h2 className={`${display()} text-center`}>What we can work on</h2>
-          <div className="mt-8 grid w-full max-w-[1000px] gap-8 tablet:mt-12 tablet:gap-10 desktop:grid-cols-2 desktop:gap-x-10">
+          <div className="mt-8 grid w-full max-w-[1200px] gap-4 tablet:mt-12 tablet:gap-5 min-[900px]:grid-cols-2">
             {areas.map((g) => (
-              <div key={g.group}>
+              <div key={g.group} className={`rounded-[28px] bg-white px-5 py-6 tablet:px-7 tablet:py-7 ${lift}`}>
                 <h3 className="font-serif text-xl leading-[1.3] text-ink-dark tablet:text-2xl">{g.group}</h3>
-                <ul className="mt-3 flex flex-wrap gap-2 tablet:mt-4">
+                <ul className="mt-3 grid grid-cols-2 gap-2 tablet:mt-4">
                   {g.topics.map((t) => (
                     <li
                       key={t}
-                      className="rounded-full bg-white px-4 py-2 text-[15px] leading-[1.3] whitespace-nowrap text-ink-dark tablet:text-base"
+                      className="flex items-center justify-center rounded-full bg-ice-100 px-3 py-2 text-center text-[15px] leading-[1.3] text-balance text-ink-dark"
                     >
                       {t}
                     </li>
