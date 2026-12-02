@@ -92,11 +92,6 @@ export default function Services() {
             <h2 className={`${display()} text-center`}>What is coaching?</h2>
             <div className={`mt-5 tablet:mt-6 ${prose}`}>
               <p>
-                Historically, coaching asks, “Where are you now, and where do you want to go?” Whereas therapy asks,
-                “Where are you now, and how did you get here?” I’m trained in both, but do not practice as a licensed
-                therapist.
-              </p>
-              <p>
                 One way to think about coaching is it’s a place to help you figure out what you want and get you closer
                 to it, more efficiently, than you would get on your own.
               </p>
@@ -108,8 +103,10 @@ export default function Services() {
               </p>
               <p>
                 You’ll also learn the best practices and understandings from all the fields I’ve studied, and the tools
-                I’ve developed along the way. I use a model that I’ve created and refined over the 16 years that I’ve
-                been in this field.
+                I’ve developed along the way. Historically, coaching asks, “Where are you now, and where do you want to
+                go?” Whereas therapy asks, “Where are you now, and how did you get here?” I’m trained in both, but do
+                not practice as a licensed therapist. I use a model that I’ve created and refined over the 16 years that
+                I’ve been in this field.
               </p>
             </div>
             {/* Placeholders until the framework handout and podcast links exist. */}
