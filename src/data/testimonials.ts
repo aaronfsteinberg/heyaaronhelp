@@ -29,7 +29,7 @@ export const featured: BannerTestimonial[] = [
     name: 'Michael Garrett',
     role: 'Founder & CEO, Plunge',
     quote:
-      'Aaron’s ability to get to the core of an issue made our work together incredibly valuable and transformative. I highly recommend him to other executives, or really anyone seeking impactful guidance.',
+      'Aaron’s ability to get to the core of an issue made our work together incredibly valuable and transformative. I highly recommend him to anyone seeking impactful guidance.',
     src: '/images/testimonial-michael.jpg',
     photo: 'left',
     tone: 'light',
