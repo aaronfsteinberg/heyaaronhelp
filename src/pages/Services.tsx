@@ -190,12 +190,12 @@ export default function Services() {
               This kind of work usually happens in recurring sessions, mostly just because that’s how it’s always been
               done. I haven’t totally broken from that, but I’ve added another option.
             </p>
-            <p className="mt-5 text-[17px] leading-[1.6] font-semibold text-ink-dark tablet:mt-6 tablet:leading-[1.7] desktop:text-xl">
+            <p className="mt-3 text-[17px] leading-[1.6] font-semibold text-ink-dark tablet:mt-4 tablet:leading-[1.7] desktop:text-xl">
               So there are two ways to work with me:
             </p>
           </div>
 
-          <div className="mt-10 grid w-full max-w-[1000px] gap-5 tablet:mt-14 tablet:grid-cols-2 tablet:gap-6">
+          <div className="mt-6 grid w-full max-w-[1000px] gap-5 tablet:mt-8 tablet:grid-cols-2 tablet:gap-6">
             {ways.map((w) => (
               <div key={w.title} className={`rounded-[28px] bg-white px-6 py-7 tablet:px-9 tablet:py-10 ${lift}`}>
                 <h3 className="font-serif text-2xl leading-[1.25] text-ink-dark tablet:text-[28px]">{w.title}</h3>
