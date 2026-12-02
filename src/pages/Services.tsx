@@ -185,9 +185,7 @@ export default function Services() {
           <div className="w-full max-w-[700px]">
             <h2 className={`${display()} text-center`}>How I do it</h2>
             <p className={`mt-5 tablet:mt-6 ${prose}`}>
-              This type of work is often done in the repeating session model. But there’s no real reason that this is
-              the way it has to be, other than the fact that this is the way it’s always been. However, I haven’t
-              entirely innovated away from this yet. So I work with couples and individuals in two different ways.
+              This kind of work usually happens in recurring sessions, mostly just because that’s how it’s always been done. I haven’t totally broken from that, but I’ve added another option. So there are two ways to work with me:
             </p>
           </div>
 
