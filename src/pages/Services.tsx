@@ -101,7 +101,7 @@ export default function Services() {
                 your life to close the gap between how you want to think, feel, and act, and what you end up doing in real time.
               </p>
               <p>
-                You’ll also learn the best practices and understandings from all the fields I’ve studied, and the tools
+                You’ll also get the best practices and knowledge from all the fields I’ve studied, and the tools
                 I’ve developed along the way. Historically, coaching asks, “Where are you now, and where do you want to
                 go?” Whereas therapy asks, “Where are you now, and how did you get here?” I’m trained in both, but do
                 not practice as a licensed therapist. I use a model that I’ve created and refined over the 16 years that
