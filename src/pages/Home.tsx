@@ -234,7 +234,7 @@ export default function Home() {
       {/* Testimonials */}
       <section aria-labelledby="testimonials-title" className="bg-ice-100 pt-15 pb-20 tablet:pt-14 tablet:pb-24 desktop:py-24">
         <h2 id="testimonials-title" className={`${display()} text-center`}>
-          Nice things people have said about me
+          Here’s nice things people have said about me.
         </h2>
         <div className="site-container mt-8 flex flex-col gap-6 tablet:mt-10 tablet:gap-8 desktop:gap-10">
           {featured.map((t) => (
