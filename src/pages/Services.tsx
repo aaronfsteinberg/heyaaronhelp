@@ -5,27 +5,71 @@ import { display, prose } from '../styles';
 
 // Copy from the Site Copy doc (Services).
 
-const areas: { group: string; topics: string[] }[] = [
+/* Group icons: Lucide (lucide.dev, ISC license), drawn inline so there's no icon package to install. */
+const iconProps = {
+  viewBox: '0 0 24 24',
+  fill: 'none',
+  stroke: 'currentColor',
+  strokeWidth: 1.75,
+  strokeLinecap: 'round',
+  strokeLinejoin: 'round',
+  className: 'size-5 tablet:size-[22px]',
+  'aria-hidden': true,
+} as const;
+
+const areas: { group: string; icon: React.ReactNode; topics: string[] }[] = [
   {
     group: 'Behavior and emotions',
-    topics: ['Compulsive behavior', 'Getting out of loops', 'Emotional regulation', 'Anxiety and depression'],
+    // heart-pulse
+    icon: (
+      <svg {...iconProps}>
+        <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+        <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" />
+      </svg>
+    ),
+    topics: ['Compulsive behavior', 'Getting out of loops', 'Emotional regulation', 'Anxiety & depression'],
   },
   {
     group: 'Relationships',
-    topics: [
-      'Conflict and communication',
-      'Infidelity and rebuilding trust',
-      'Intimacy and connection',
-      'Relationships after kids',
-    ],
+    // users
+    icon: (
+      <svg {...iconProps}>
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+        <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+        <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+        <circle cx="9" cy="7" r="4" />
+      </svg>
+    ),
+    topics: ['Conflict & communication', 'Infidelity & rebuilding trust', 'Intimacy & connection', 'Relationships after kids'],
   },
   {
     group: 'Who you are',
-    topics: ['Identity', 'Meaning and purpose', 'Self-worth and perfectionism', 'Honesty and vulnerability'],
+    // fingerprint
+    icon: (
+      <svg {...iconProps}>
+        <path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4" />
+        <path d="M14 13.12c0 2.38 0 6.38-1 8.88" />
+        <path d="M17.29 21.02c.12-.6.43-2.3.5-3.02" />
+        <path d="M2 12a10 10 0 0 1 18-6" />
+        <path d="M2 16h.01" />
+        <path d="M21.8 16c.2-2 .131-5.354 0-6" />
+        <path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2" />
+        <path d="M8.65 22c.21-.66.45-1.32.57-2" />
+        <path d="M9 6.8a6 6 0 0 1 9 5.2v2" />
+      </svg>
+    ),
+    topics: ['Identity', 'Meaning & purpose', 'Self-worth & perfectionism', 'Honesty & vulnerability'],
   },
   {
     group: 'Work',
-    topics: ['Performance and success', 'Leadership', 'Work and career crises', 'Creativity'],
+    // briefcase
+    icon: (
+      <svg {...iconProps}>
+        <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+        <rect width="20" height="14" x="2" y="6" rx="2" />
+      </svg>
+    ),
+    topics: ['Performance & success', 'Leadership', 'Work & career crises', 'Creativity'],
   },
 ];
 
@@ -110,15 +154,20 @@ export default function Services() {
       <section className="bg-ice-100 pt-15 pb-15 tablet:py-20 desktop:py-24">
         <div className="site-container flex flex-col items-center">
           <h2 className={`${display()} text-center`}>What we can work on</h2>
-          <div className="mt-8 grid w-full max-w-[1200px] gap-4 tablet:mt-12 tablet:gap-5 min-[900px]:grid-cols-2">
+          <div className="mt-8 grid w-full max-w-[640px] gap-4 tablet:mt-12 tablet:gap-5 desktop:max-w-[1200px] desktop:grid-cols-2">
             {areas.map((g) => (
-              <div key={g.group} className={`rounded-[28px] bg-white px-5 py-6 tablet:px-7 tablet:py-7 ${lift}`}>
-                <h3 className="font-serif text-xl leading-[1.3] text-ink-dark tablet:text-2xl">{g.group}</h3>
-                <ul className="mt-3 grid grid-cols-2 gap-2 tablet:mt-4">
+              <div key={g.group} className={`rounded-[28px] bg-white px-5 py-6 tablet:px-6 tablet:py-7 ${lift}`}>
+                <div className="flex items-center gap-3">
+                  <span className="flex size-10 flex-none items-center justify-center rounded-full bg-ice-100 text-navy tablet:size-11">
+                    {g.icon}
+                  </span>
+                  <h3 className="font-serif text-xl leading-[1.3] text-ink-dark tablet:text-2xl">{g.group}</h3>
+                </div>
+                <ul className="mt-4 grid gap-2 min-[540px]:grid-cols-2 tablet:mt-5">
                   {g.topics.map((t) => (
                     <li
                       key={t}
-                      className="flex items-center justify-center rounded-full bg-ice-100 px-3 py-2 text-center text-[15px] leading-[1.3] text-balance text-ink-dark"
+                      className="rounded-full bg-ice-100 px-3 py-2 text-center text-[15px] leading-[1.3] whitespace-nowrap text-ink-dark"
                     >
                       {t}
                     </li>
