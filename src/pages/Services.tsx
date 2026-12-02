@@ -86,10 +86,17 @@ const ways: { title: string; text: string }[] = [
 // Shown under the tiles, each beneath the way of working it speaks to.
 const doctors: Testimonial[] = [sessionsQuote, asyncQuote];
 
-const pricing = [
-  'I charge $285 an hour for my time. It doesn’t matter if it’s live or asynchronous, however much time you utilize that is what you’re billed for.',
-  'For live, you can book as much or as little time as you want, but you need to pay for what you book regardless of what you use.',
-  'For async, I’ll bill you for the aggregate of what it takes to listen and respond to your messages every week.',
+const pricingNote =
+  'It doesn’t matter if it’s live or asynchronous, however much time you utilize that is what you’re billed for.';
+const pricing: { label: string; text: string }[] = [
+  {
+    label: 'Live',
+    text: 'You can book as much or as little time as you want, but if you end up using less, you still pay the same as you booked.',
+  },
+  {
+    label: 'Async',
+    text: 'I’ll bill you for the aggregate of what it takes to listen and respond to your messages every week.',
+  },
 ];
 
 const philosophy = [
@@ -237,14 +244,27 @@ export default function Services() {
         </div>
       </section>
 
-      {/* Pricing */}
+      {/* Pricing: one card, the rate up top and a row for each way of working */}
       <section className="bg-ice-100 pt-15 pb-15 tablet:py-20 desktop:py-24">
-        <div className="site-container max-w-[700px]">
+        <div className="site-container flex flex-col items-center">
           <h2 className={`${display()} text-center`}>Pricing</h2>
-          <div className={`mt-5 tablet:mt-6 ${prose}`}>
-            {pricing.map((p) => (
-              <p key={p.slice(0, 24)}>{p}</p>
-            ))}
+          <div
+            className={`mt-8 w-full max-w-[760px] rounded-[28px] bg-white px-6 py-8 tablet:mt-10 tablet:px-12 tablet:py-10 ${lift}`}
+          >
+            <p className="text-center font-serif text-[48px] leading-none text-navy tablet:text-[60px]">
+              $285<span className="ml-2 font-sans text-xl font-light text-ink tablet:text-2xl">/ hour</span>
+            </p>
+            <p className="mx-auto mt-4 max-w-[560px] text-center text-[17px] leading-[1.6] font-light text-balance text-ink tablet:text-lg">
+              {pricingNote}
+            </p>
+            <dl className="mt-8 divide-y divide-ice-200 border-t border-ice-200">
+              {pricing.map((row) => (
+                <div key={row.label} className="grid gap-1 py-5 tablet:grid-cols-[110px_1fr] tablet:gap-6">
+                  <dt className="font-serif text-xl text-ink-dark">{row.label}</dt>
+                  <dd className="m-0 text-[17px] leading-[1.6] font-light text-ink tablet:text-lg">{row.text}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
       </section>
