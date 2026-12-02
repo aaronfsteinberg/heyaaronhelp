@@ -98,12 +98,18 @@ export default function Services() {
               </p>
               <p>
                 One way to think about coaching is it’s a place to help you figure out what you want and get you closer
-                to it, more efficiently, than you would get on your own. In practice, it’s a guided conversation that uses inquiry, feedback,
-                education, and skill-building to help you get to know yourself better, learn better emotional
-                regulation skills, and feel more agency in your life to close the gap between how you want to think,
-                feel, and act, and what you end up doing in the heat of the moment. You’ll also learn the best practices
-                and understandings from all the fields I’ve studied, and the tools I’ve developed along the way. I use a
-                model that I’ve created and refined over the 16 years that I’ve been in this field.
+                to it, more efficiently, than you would get on your own.
+              </p>
+              <p>
+                In practice, it’s a guided conversation that uses inquiry, feedback, education, and skill-building to
+                help you get to know yourself better, learn better emotional regulation skills, and feel more agency in
+                your life to close the gap between how you want to think, feel, and act, and what you end up doing in
+                the heat of the moment.
+              </p>
+              <p>
+                You’ll also learn the best practices and understandings from all the fields I’ve studied, and the tools
+                I’ve developed along the way. I use a model that I’ve created and refined over the 16 years that I’ve
+                been in this field.
               </p>
             </div>
             {/* Placeholders until the framework handout and podcast links exist. */}
