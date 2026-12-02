@@ -217,11 +217,12 @@ export default function Services() {
                     className="size-16 flex-none rounded-full object-cover tablet:size-20"
                   />
                 )}
-                <div>
+                {/* Name sits at the bottom so the two columns' names line up. */}
+                <div className="flex flex-col">
                   <blockquote className="m-0 font-serif text-[17px] leading-[1.5] text-pretty text-ink-dark tablet:text-lg">
                     “{d.quote}”
                   </blockquote>
-                  <figcaption className="mt-3 flex flex-col font-sans">
+                  <figcaption className="mt-auto flex flex-col pt-3 font-sans">
                     <span className="text-base leading-[1.4] font-bold text-ink-dark">{d.name}</span>
                     {d.role && <span className="text-[15px] leading-[1.4] whitespace-pre-line text-ink">{d.role}</span>}
                   </figcaption>
