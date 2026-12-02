@@ -61,7 +61,7 @@ const areas: { group: string; icon: React.ReactNode; topics: string[] }[] = [
     topics: ['Identity', 'Meaning & purpose', 'Self-worth & perfectionism', 'Honesty & vulnerability'],
   },
   {
-    group: 'Work',
+    group: 'Work and ambition',
     // briefcase
     icon: (
       <svg {...iconProps}>
