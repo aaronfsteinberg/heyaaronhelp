@@ -172,9 +172,9 @@ export default function Home() {
           </p>
 
           <div className="mt-8 flex flex-col items-center gap-3 tablet:mt-10">
-            <ButtonLink to="/contact">Book a Call</ButtonLink>
-            <p className="text-[15px] leading-[1.4] font-light text-ink tablet:text-base">
-              Worst case, you had a nice conversation.
+            <ButtonLink to="/contact">Book an Intro Call</ButtonLink>
+            <p className="text-[17px] leading-[1.4] font-light text-ink tablet:text-lg">
+              It’s free, so worst case, you had a nice conversation.
             </p>
           </div>
         </div>
