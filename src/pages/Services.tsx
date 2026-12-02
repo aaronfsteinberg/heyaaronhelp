@@ -98,8 +98,7 @@ export default function Services() {
               <p>
                 In practice, it’s a guided conversation that uses inquiry, feedback, education, and skill-building to
                 help you get to know yourself better, learn better emotional regulation skills, and feel more agency in
-                your life to close the gap between how you want to think, feel, and act, and what you end up doing in
-                the heat of the moment.
+                your life to close the gap between how you want to think, feel, and act, and what you end up doing in real time.
               </p>
               <p>
                 You’ll also learn the best practices and understandings from all the fields I’ve studied, and the tools
