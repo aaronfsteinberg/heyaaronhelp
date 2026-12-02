@@ -89,7 +89,7 @@ export default function Services() {
           </h1>
 
           <div className="mt-10 w-full max-w-[700px] tablet:mt-14 desktop:mt-16">
-            <h2 className={`${display()} text-center`}>What coaching is</h2>
+            <h2 className={`${display()} text-center`}>What is coaching?</h2>
             <div className={`mt-5 tablet:mt-6 ${prose}`}>
               <p>
                 Historically, coaching asks, “Where are you now, and where do you want to go?” Whereas therapy asks,
