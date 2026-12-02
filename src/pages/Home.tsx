@@ -165,7 +165,8 @@ export default function Home() {
               live sessions and asynchronous video and voice support
             </strong>{' '}
             to help individuals and couples explore these questions, and many other important ones:
-            <br />
+          </p>
+          <p className="mt-3 tablet:mt-4 max-w-[820px] text-center text-[19px] leading-[1.45] text-balance text-ink-dark tablet:text-[22px] desktop:text-2xl desktop:leading-[1.45]">
             things like who you are and what the hell we’re doing here, and identity and relationship crises{' '}
             <span className="whitespace-nowrap">(work, infidelity, health, whatever).</span>
           </p>
