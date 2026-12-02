@@ -220,5 +220,5 @@ export const asyncQuote: Testimonial = {
   role: "PhD, Licensed Psychologist",
   src: '/images/testimonial-molly.jpg',
   quote:
-    "I have witnessed Aaron working asynchronously and I am consistently impressed by his skills and his approach. I can say without hesitation that he has a strong, nuanced understanding of what allows individuals and couples to function well and what makes them struggle. His warmth and compassion for those who seek his support are unparalleled.",
+    "I’ve watched Aaron’s async work and I’m consistently impressed by his skills and approach. I can say without hesitation that he has a strong, nuanced understanding of what allows individuals and couples to function well and what makes them struggle. His warmth and compassion for those who seek his support are unparalleled.",
 };
