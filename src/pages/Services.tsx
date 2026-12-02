@@ -184,8 +184,15 @@ export default function Services() {
         <div className="site-container flex flex-col items-center">
           <div className="w-full max-w-[700px]">
             <h2 className={`${display()} text-center`}>How I do it</h2>
-            <p className={`mt-5 tablet:mt-6 ${prose}`}>
-              This kind of work usually happens in recurring sessions, mostly just because that’s how it’s always been done. I haven’t totally broken from that, but I’ve added another option. So there are two ways to work with me:
+          </div>
+          {/* Two even lines from tablet up; a little wider and a hair smaller than the body text so it fits. */}
+          <div className="mt-5 w-full max-w-[700px] tablet:mt-6 desktop:max-w-[840px]">
+            <p className="text-[17px] leading-[1.6] font-light text-balance text-ink tablet:leading-[1.7] desktop:text-xl">
+              This kind of work usually happens in recurring sessions, mostly just because that’s how it’s always been
+              done. I haven’t totally broken from that, but I’ve added another option.
+            </p>
+            <p className="mt-5 text-[17px] leading-[1.6] font-semibold text-ink-dark tablet:mt-6 tablet:leading-[1.7] desktop:text-xl">
+              So there are two ways to work with me:
             </p>
           </div>
 
