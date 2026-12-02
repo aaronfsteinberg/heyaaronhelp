@@ -164,10 +164,13 @@ export default function Home() {
             <strong className="font-semibold text-navy">
               live sessions and asynchronous video and voice support
             </strong>{' '}
-            to help individuals and couples explore these questions, and many other important ones: things like who
-            you are and what the hell we’re doing here, and identity and relationship crises{' '}
-            <span className="whitespace-nowrap">(work, infidelity, health, whatever).</span>
+            to help individuals and couples explore these questions, and many other important ones:
             <br />
+            things like who you are and what the hell we’re doing here, and identity and relationship crises{' '}
+            <span className="whitespace-nowrap">(work, infidelity, health, whatever).</span>
+          </p>
+
+          <p className="mt-5 max-w-[820px] text-center font-serif text-[22px] leading-[1.3] text-balance text-navy tablet:mt-6 tablet:text-[26px] desktop:text-[28px]">
             It’s sort of like therapy, but you actually look forward to it.
           </p>
 
@@ -252,7 +255,7 @@ export default function Home() {
             </p>
             <div className="mt-7 tablet:mt-9">
               <ButtonLink to="/contact" className={lightButtonClasses}>
-                Book a Call
+                Book an Intro Call
               </ButtonLink>
             </div>
             <img
