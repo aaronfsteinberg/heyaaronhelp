@@ -73,7 +73,7 @@ export default function Footer() {
         </nav>
 
         <p className="mt-6 text-xs leading-[21px] tracking-[0.3px] text-footer-muted opacity-68 tablet:mt-7 tablet:text-sm">
-          © 2026. Designed by <span className="text-footer">Freshlymade</span>
+          © 2026. Designed by <span className="text-footer">Trevor Jones and me</span>
         </p>
       </div>
     </footer>
