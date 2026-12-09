@@ -210,7 +210,7 @@ export default function Home() {
               .
             </p>
             <p>
-              While it pains me to call myself a “coach,” I refuse come up with my version of “self-awareness,
+              While it pains me to call myself a “coach,” I refuse to come up with my version of “self-awareness,
               confidence, and freedom master” or some nonsense like that. I’m just kind of a guy.
             </p>
             <p>
