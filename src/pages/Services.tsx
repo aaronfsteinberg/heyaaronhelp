@@ -99,13 +99,16 @@ const pricing: { label: string; text: string }[] = [
   },
 ];
 
-const philosophy = [
-  'Although if you ask me, I’ll definitely give you my opinion and certainly the best practices, I really don’t like the orientation that a session has to be focused on a laundry list of things that are going wrong and the incessant problems we need to solve. When we do it this way, we tend to dread our sessions and not really want to keep going.',
-  'I like it better to think of sessions or asynchronous communication as an exploration. You don’t have to always come in with a problem to fix or only do it when something’s going wrong. Of course I am here to help make things better. Most people don’t seek out help when everything is perfect. I’m not saying you can’t seek my guidance and support with hard s#it. You can bring an intention, something you want to talk about, or something you want to change. But in my model, we’re going to see what happens as you turn toward yourself. That’s usually where the good stuff is.',
-  'A lot of my work is based in a psychodynamic philosophy (jargon, I know, sorry), which means that I believe that the necessary doorways emerge when you’re guided toward them and to make space for them, that our brains and consciousness are systems that actually know how to evolve instinctively.',
-  'This does not mean I’m one of those people that think you have all the answers that you need inside yourself. The whole point of hiring me is that I’ve spent a ton of time studying all this stuff and understanding how people grow and heal. But this isn’t going to be me asking you “And how does that make you feel?” over and over again or making you “unpack” your past constantly and relationship with your parents (therapy cliché) and it’s also not going to be me telling you my five-point proprietary SYSTEM for solving all your problems in just three easy steps and $12,000 (coaching cliché). My knowledge and skills are best utilized when we can build off of what comes up for you naturally in the midst of this type of growth experience. And when we do it this way, it becomes really fascinating and enjoyable, as opposed to something to dread.',
-  'One of the most important things to me personally and as a practitioner is the attempt to face ourselves with humility and honesty, and the search for what’s most real within and outside. I think growth starts when we stop taking ourselves so seriously, and we can inhabit that magical place between defensiveness and self-deprecation.',
-  'In a certain way, I believe that working on yourself is the process of living more and more in reality. There’s so much that we don’t know about ourselves and don’t know about the world. And instead of living in that uncertainty, we overlay our experiences with so many assumptions about ourselves and others, filling in the blanks in really poorly organized, poorly constructed ways that then become “truth.” The process of growing and developing is in a certain way the process of questioning all of that, looking in the mirror at the ways we are living in a fantasy world of exaggerated and overgeneralized negativity and positivity that cause us to loop in the same habits and feel torn and lost in the same ways over and over again, and instead living more and more in reality, which I believe leads to much greater freedom and well-being, which is kind of the whole point.',
+const philosophy: React.ReactNode[] = [
+  <>
+    I don’t love the idea that <em>sessions</em>
+    {' have to be a laundry list of what’s going wrong and incessant problems to fix. That way, we tend to dread our sessions and stop wanting to keep going. I prefer to think of sessions, live or async, as an exploration. (Wait! Let me explain. Don’t click off the page 😛)'}
+  </>,
+  'Of course I’m here to help make things better. Most people don’t seek out help when everything is perfect. You can absolutely bring me the hard s#it. I’ll give you my opinion and the best practices from psych, spirituality, etc. It also helps to bring an intention, something you want to talk about, or something you want to change. But in my model, we’re going to see what happens as you turn toward yourself. That’s usually where the good stuff is.',
+  'A lot of my work is based in a psychodynamic philosophy (jargon, I know, sorry), which means I believe the necessary doorways emerge when you’re guided toward them and make space for them, and that our brains and consciousness actually know how to evolve instinctively. (However, I can’t claim to know how that came to be.) This doesn’t mean I’m one of those people who think you have all the answers you need inside yourself. The whole point of hiring me is that I’ve spent a ton of time studying how people grow and heal.',
+  'Whatever you bring, this isn’t going to be me asking you “And how does that make you feel?” over and over or making you endlessly “unpack” your past and your relationship with your parents (therapy cliché). It’s certainly also not going to be me telling you my five-point proprietary SYSTEM for solving all your problems in just three easy steps and $12,000 (coaching cliché). My knowledge and skills are most useful when we build off what you think and feel in the moment. Done this way, it becomes really fascinating and enjoyable, not something you have to drag yourself to.',
+  'One of the most important things to me, personally and as a practitioner, is trying to face ourselves with humility and honesty, and searching for what’s most real inside and out. I think growth starts when we stop taking ourselves so seriously and inhabit that magical place between defensiveness and self-deprecation.',
+  'In a certain way, I believe working on yourself is the process of living more and more in reality. There’s so much we don’t know about ourselves, other people, and the world. Instead of living in that uncertainty, we overlay our experiences with so many assumptions, filling in the blanks in poorly organized ways that then become “truth.” Growing and developing means questioning all of that: looking in the mirror at the ways we’re living in a fantasy world of exaggerated and overgeneralized negativity and positivity that keep us looping in the same habits and feeling torn and lost in the same ways. My goal is for both of us to live more and more in reality, which I believe leads to much greater freedom and well-being, which is kind of the whole point.',
 ];
 
 // Same lift as the message bubbles on Home.
@@ -274,8 +277,8 @@ export default function Services() {
         <div className="site-container max-w-[700px]">
           <h2 className={`${display()} text-center`}>My Practice Philosophy</h2>
           <div className={`mt-5 tablet:mt-6 ${prose}`}>
-            {philosophy.map((p) => (
-              <p key={p.slice(0, 24)}>{p}</p>
+            {philosophy.map((p, i) => (
+              <p key={i}>{p}</p>
             ))}
           </div>
         </div>
