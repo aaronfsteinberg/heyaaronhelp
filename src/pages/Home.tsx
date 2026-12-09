@@ -193,7 +193,7 @@ export default function Home() {
               className="absolute inset-0 translate-x-2.5 translate-y-2.5 rounded-full bg-ice-300 tablet:translate-x-4 tablet:translate-y-4 desktop:translate-x-5 desktop:translate-y-5"
             />
             <img
-              src="/images/about-aaron.png"
+              src="/images/aaron-coach-name-tag.jpg"
               alt="Aaron Steinberg"
               width={340}
               height={340}
