@@ -147,9 +147,9 @@ export default function Services() {
             </div>
             {/* Placeholders until the framework handout and podcast links exist. */}
             <div className="mt-8 flex flex-col items-center gap-4 tablet:mt-10">
-              <span className={wrapButton}>Download a pdf of My Framework for Free</span>
+              <span className={wrapButton}>Download a PDF of My Framework for Free</span>
               <span className={wrapButton}>
-                Listen to My Podcast on How to Be a Client and Get the Most of Coaching or Therapy Sessions
+                Listen to My Podcast on How to Be a Client and Get the Most out of Coaching or Therapy Sessions
               </span>
             </div>
           </div>
