@@ -135,14 +135,14 @@ export default function Services() {
               <p>
                 In practice, it’s a guided conversation that uses inquiry, feedback, education, and skill-building to
                 help you get to know yourself better, learn better emotional regulation skills, and feel more agency in
-                your life to close the gap between how you want to think, feel, and act, and what you end up doing in real time.
+                your life to close the gap between how you want to think, feel, and act, and what you end up doing in
+                real time. You’ll also get the best practices and knowledge from all the fields I’ve studied, and the
+                tools I’ve developed along the way.
               </p>
               <p>
-                You’ll also get the best practices and knowledge from all the fields I’ve studied, and the tools
-                I’ve developed along the way. Historically, coaching asks, “Where are you now, and where do you want to
-                go?” Whereas therapy asks, “Where are you now, and how did you get here?” I’m trained in both, but do
-                not practice as a licensed therapist. I use a model that I’ve created and refined over the 16 years that
-                I’ve been in this field.
+                Historically, coaching asks, “Where are you now, and where do you want to go?” Whereas therapy asks,
+                “Where are you now, and how did you get here?” I’m trained in both, but do not practice as a licensed
+                therapist. I use a model that I’ve created and refined over the 16 years that I’ve been in this field.
               </p>
             </div>
             {/* Placeholders until the framework handout and podcast links exist. */}
